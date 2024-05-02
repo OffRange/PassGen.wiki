@@ -1,4 +1,3 @@
-# Installation Guide
 You can include PassGen in your Kotlin project via [JitPack](https://jitpack.io/#OffRange/PassGen).
 
 ### Gradle Kotlin DSL
