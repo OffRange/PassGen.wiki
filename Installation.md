@@ -1,6 +1,6 @@
 You can include PassGen in your Kotlin project via [JitPack](https://jitpack.io/#OffRange/PassGen).
 
-### Gradle Kotlin DSL
+## Gradle Kotlin DSL
 
 For Gradle Kotlin DSL (`build.gradle.kts`), add the JitPack repository and dependency as follows:
 
@@ -14,7 +14,7 @@ dependencies {
 }
 ```
 
-### Maven
+## Maven
 
 For Maven, add the JitPack repository and dependency to your `pom.xml` file:
 
